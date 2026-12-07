@@ -1,0 +1,5 @@
+cluster,jumlah_region,LDR,AASD,OV,ASO,APO,silhouette,medoid,anggota
+1,8,0.568916,3.491422,3901.0,542.484849,67.197769,0.126646,Northern Europe,"Southern Europe, Western Europe, Northern Europe, Central America, East Africa, US Center, South America, West Africa"
+2,12,0.576875,3.508803,1899.583333,530.091166,61.106707,0.34644,Southeast Asia,"West Asia, Southeast Asia, South Asia, Eastern Asia, West of USA, South of USA, Oceania, Central Africa, Eastern Europe, Caribbean, North Africa, East of USA"
+3,1,0.525773,3.38488,291.0,547.132342,77.443127,0.0,Canada,Canada
+4,2,0.564912,3.493421,280.0,521.697701,73.412112,0.326462,Central Asia,"Southern Africa, Central Asia"

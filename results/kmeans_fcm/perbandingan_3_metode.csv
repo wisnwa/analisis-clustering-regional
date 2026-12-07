@@ -1,0 +1,4 @@
+metode,k_efektif,silhouette,dbi,ukuran_klaster,peringkat_silhouette,peringkat_dbi
+K-Medoids (PAM),4,0.253190,0.971249,"[12, 8, 2, 1]",1,2
+K-Means,4,0.245483,0.964814,"[11, 9, 2, 1]",2,1
+Fuzzy C-Means,4,0.182400,1.446664,"[9, 7, 4, 3]",3,3

@@ -1,0 +1,8 @@
+k,pam_cost,silhouette,dbi,ukuran_klaster,medoid,penurunan_cost
+2,9.287949562294783,0.19071231161777008,1.5674168390960874,"[12, 11]","Southeast Asia, US Center",
+3,7.995271258009851,0.2314341779859541,1.3017939013578321,"[12, 8, 3]","Northern Europe, Southeast Asia, Central Asia",1.292678304284932
+4,6.941174547937193,0.2531900591584018,0.9712494915725881,"[12, 8, 2, 1]","Northern Europe, Southeast Asia, Canada, Central Asia",1.054096710072658
+5,6.252290859486813,0.24323275732343538,0.816061443967865,"[12, 7, 2, 1, 1]","Northern Europe, Southeast Asia, East Africa, Canada, Central Asia",0.68888368845038
+6,5.665437801289107,0.21271810402822827,0.6747118140186962,"[12, 7, 1, 1, 1, 1]","Northern Europe, Southeast Asia, East Africa, Southern Africa, Canada, Central Asia",0.5868530581977058
+7,5.089987272390645,0.1948383290813564,0.6058613191984874,"[10, 8, 1, 1, 1, 1, 1]","South America, Southeast Asia, West Africa, East Africa, Southern Africa, Canada, Central Asia",0.5754505288984619
+8,4.555293036365045,0.16586230289849616,0.5905777457386101,"[9, 8, 1, 1, 1, 1, 1, 1]","South America, Southeast Asia, West Africa, East Africa, Central Africa, Southern Africa, Canada, Central Asia",0.5346942360256

@@ -1,0 +1,19 @@
+# Dataset mentah (besar; siapkan secara lokal)
+data/raw/*.csv
+data/raw/*.parquet
+data/raw/*.zip
+!data/raw/.gitkeep
+
+# Dataset mentah dan unduhan arsip lokal
+archive (2)/
+
+# OS dan notebook
+.DS_Store
+.ipynb_checkpoints/
+
+# Python environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
